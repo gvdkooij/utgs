@@ -1,0 +1,6 @@
+.env
+chrome-profile/
+uploads/
+__pycache__/
+.venv/
+*.db
