@@ -57,6 +57,7 @@ kopieer de map `chrome-profile/` naar de server.
 ## Starten
 
 ```bash
+chmod +x run.sh login-desktop.sh
 ./run.sh
 # of als systemd-service: kopieer utgs.service naar /etc/systemd/system/
 # en pas de gebruiker/map aan
@@ -93,6 +94,7 @@ sleutels of de map `chrome-profile/` in Git:
 | `app.py` | FastAPI-server: `POST /upload`, `GET /health` |
 | `gravity_upload.py` | Upload naar Gravity Sketch via Playwright/Chromium |
 | `login.py` | Eén keer inloggen, sessie bewaren |
+| `login-desktop.sh` | Open Chromium met het UTGS-profiel (voor login via VNC-bureaublad) |
 | `run.sh` | Start de API op poort 8000 |
 | `utgs.service` | Voorbeeld systemd-service |
 | `.env.example` | Voorbeeldinstellingen (kopieer naar `.env`) |
